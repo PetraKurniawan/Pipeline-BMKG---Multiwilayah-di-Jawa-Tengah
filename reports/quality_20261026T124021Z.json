@@ -1,0 +1,98 @@
+{
+  "run_id": "20261026T124021Z",
+  "kode_wilayah": 8563,
+  "requests_total": 8563,
+  "requests_ok": 8561,
+  "ingestion_success_rate": 99.98,
+  "failed_adm4": [
+    "33.05.11.2001",
+    "33.27.03.2013"
+  ],
+  "avg_attempts": null,
+  "fetch_window_minutes": 373.7,
+  "rows_raw": 150278,
+  "rows_clean": 150278,
+  "desa_raw": 8561,
+  "desa_clean": 8561,
+  "completeness_pct": 100.0,
+  "completeness_per_column_pct": {
+    "run_id": 100.0,
+    "fetched_at_utc": 99.84,
+    "source": 100.0,
+    "adm4": 100.0,
+    "provinsi": 100.0,
+    "kotkab": 100.0,
+    "kecamatan": 100.0,
+    "desa": 100.0,
+    "latitude": 100.0,
+    "longitude": 100.0,
+    "local_datetime": 100.0,
+    "utc_datetime": 100.0,
+    "analysis_date": 100.0,
+    "temperature_c": 100.0,
+    "humidity_percent": 100.0,
+    "weather_code": 100.0,
+    "weather_desc": 100.0,
+    "weather_desc_en": 100.0,
+    "wind_speed_kmh": 100.0,
+    "wind_direction": 100.0,
+    "cloud_cover_percent": 100.0,
+    "visibility_text": 0.0
+  },
+  "rows_quarantined": 0,
+  "validity_pct": 100.0,
+  "duplicate_rate_raw_pct": 0.0,
+  "timeliness_median_hours": 4.66,
+  "timeliness_max_hours": 14.28,
+  "analysis_date_distribution": {
+    "2026-10-26 12:00:00+00:00": 138652,
+    "2026-10-26 00:00:00+00:00": 11626
+  },
+  "schema_consistency_pct": 100.0,
+  "records_per_adm4": {
+    "17": 4438,
+    "18": 3505,
+    "19": 618
+  },
+  "mart_rows_before": 503428,
+  "mart_rows_after": 503428,
+  "mart_rows_added": 0,
+  "mart_desa": 8561,
+  "mart_snapshots": 5,
+  "duplicate_rate_mart_pct": 0.0,
+  "time_extract_s": 0.04,
+  "time_transform_s": 15.43,
+  "time_mart_s": 8.24,
+  "time_total_s": 23.71,
+  "size_raw_bytes": 116917553,
+  "size_clean_bytes": 1042655,
+  "size_mart_bytes": 2157429,
+  "bench_csv_bytes": 37875346,
+  "bench_csv_write_s": 8.704,
+  "bench_csv_read_s": 1.056,
+  "bench_parquet_bytes": 1042655,
+  "bench_parquet_write_s": 0.773,
+  "bench_parquet_read_s": 0.388,
+  "criteria": {
+    "ingestion_success_rate": {
+      "nilai": 99.98,
+      "target": ">= 99.0",
+      "status": "LULUS"
+    },
+    "completeness_pct": {
+      "nilai": 100.0,
+      "target": ">= 95.0",
+      "status": "LULUS"
+    },
+    "duplicate_rate_mart_pct": {
+      "nilai": 0.0,
+      "target": "== 0.0",
+      "status": "LULUS"
+    },
+    "schema_consistency_pct": {
+      "nilai": 100.0,
+      "target": "== 100.0",
+      "status": "LULUS"
+    }
+  }
+}

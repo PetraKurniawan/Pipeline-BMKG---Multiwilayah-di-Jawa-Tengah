@@ -1,0 +1,1 @@
+run_id,fetched_at_utc,source,adm4,provinsi,kotkab,kecamatan,desa,latitude,longitude,local_datetime,utc_datetime,analysis_date,temperature_c,humidity_percent,weather_code,weather_desc,weather_desc_en,wind_speed_kmh,wind_direction,cloud_cover_percent,visibility_text,reason
